@@ -9,6 +9,7 @@ Lisenssi: GPLv3+
 [//]: # (Huom.: Aakkosjärjestys)
 
 ## Pääkehittäjät
+  * Simone Esposito (Ylläpitäjä)
   * Dominik Schürmann (Ylläpitäjä)
   * Vincent Breitmoser
 

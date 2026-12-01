@@ -9,6 +9,7 @@ Licenza: GPLv3+
 [//]: # (NOTA: orde alfabética)
 
 ## Desenvolvedoras principais
+  * Simone Esposito (Maintainer)
   * Dominik Schürmann (Maintainer)
   * Vincent Breitmoser
 

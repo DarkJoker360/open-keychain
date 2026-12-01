@@ -9,6 +9,7 @@
 [//]: # (NOTE: Alphabetic ordering)
 
 ## 메인 개발자
+  * Simone Esposito (프로젝트 관리자)
   * Dominik Schürmann (프로젝트 관리자)
   * Vincent Breitmoser
 

@@ -9,6 +9,7 @@ Licence: GPLv3+
 [//]: # (NOTE: Alphabetic ordering)
 
 ## Vedoucí vývojáři
+  * Simone Esposito (Správce projektu)
   * Dominik Schürmann (Správce projektu)
   * Vincent Breitmoser
 

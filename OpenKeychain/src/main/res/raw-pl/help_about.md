@@ -9,6 +9,7 @@ Licencja: GPLv3+
 [//]: # (NOTE: Alphabetic ordering)
 
 ## Główni deweloperzy
+  * Simone Esposito (Opiekun projektu)
   * Dominik Schürmann (Opiekun projektu)
   * Vincent Breitmoser
 

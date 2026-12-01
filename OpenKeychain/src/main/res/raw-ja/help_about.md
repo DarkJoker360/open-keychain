@@ -9,6 +9,7 @@
 [//]: # (NOTE: Alphabetic ordering)
 
 ## メイン開発者
+  * Simone Esposito (メンテナ)
   * Dominik Schürmann (メンテナ)
   * Vincent Breitmoser
 

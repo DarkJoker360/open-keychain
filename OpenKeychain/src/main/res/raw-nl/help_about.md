@@ -9,6 +9,7 @@ Licentie: GPLv3+
 [//]: # (NOTE: Alphabetic ordering)
 
 ## Hoofdontwikkelaars
+  * Simone Esposito (beheerder)
   * Dominik Schürmann (beheerder)
   * Vincent Breitmoser
 

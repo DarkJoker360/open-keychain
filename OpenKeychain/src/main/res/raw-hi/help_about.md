@@ -9,6 +9,7 @@ License: GPLv3+
 
 
 ## Main Developers
+  * Simone Esposito (Maintainer)
   * Dominik Schürmann (Maintainer)
   * Vincent Breitmoser
 

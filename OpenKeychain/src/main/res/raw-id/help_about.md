@@ -9,6 +9,7 @@ Lisensi: GPLv3+
 [//]: # (NOTE: Alphabetic ordering)
 
 ## Pengembang Utama
+  * Simone Esposito (Pengelola)
   * Dominik Schürmann (Pengelola)
   * Vincent Breitmoser
 

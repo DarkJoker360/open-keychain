@@ -9,6 +9,7 @@ Baimena: GPLv3+
 [//]: # (OHARRA: Alfabetikoki antolatuta)
 
 ## Garatzaile Nagusiak
+  * Simone Esposito (Mantentzaileak)
   * Dominik Schürmann (Mantentzaileak)
   * Vincent Breitmoser
 

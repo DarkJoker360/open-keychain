@@ -9,6 +9,7 @@ Licență: GPLv3+
 [//]: # (NOTE: Alphabetic ordering)
 
 ## Dezvoltatorii principali
+  * Simone Esposito (Administrator)
   * Dominik Schürmann (Administrator)
   * Vincent Breitmoser
 

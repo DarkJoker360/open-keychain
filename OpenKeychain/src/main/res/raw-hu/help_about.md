@@ -9,6 +9,7 @@ Licenc: GPLv3+
 [//]: # (MEGJEGYZÉS: ábécé sorrend)
 
 ## Fő fejlesztők
+  * Simone Esposito (karbantartó)
   * Dominik Schürmann (karbantartó)
   * Vincent Breitmoser
 

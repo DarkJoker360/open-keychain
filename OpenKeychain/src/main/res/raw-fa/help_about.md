@@ -9,6 +9,7 @@
 [//]: # (NOTE: Alphabetic ordering)
 
 توسعه‌دهنده‌گان اصلی
+  * Simone Esposito (نگه دارنده)
   * Dominik Schürmann (نگه دارنده)
   * Vincent Breitmoser
 

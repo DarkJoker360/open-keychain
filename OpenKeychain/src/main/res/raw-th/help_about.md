@@ -9,6 +9,7 @@
 [//]: # (หมายเหตุ: เรียงลำดับตามอักษร)
 
 ## นักพัฒนาหลัก
+  * Simone Esposito (ผู้ดูแลรักษา)
   * Dominik Schürmann (ผู้ดูแลรักษา)
   * Vincent Breitmoser
 

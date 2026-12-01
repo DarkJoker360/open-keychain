@@ -9,6 +9,7 @@
 
 
 ## Κύριοι Προγραμματιστές
+  * Simone Esposito (Maintainer)
   * Dominik Schürmann (Maintainer)
   * Vincent Breitmoser
 

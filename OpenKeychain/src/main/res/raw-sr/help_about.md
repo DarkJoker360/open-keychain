@@ -9,6 +9,7 @@
 [//]:
 
 ## Главни програмери
+  * Simone Esposito (одржавалац)
   * Доминик Ширман (Dominik Schürmann, одржавалац)
   * Винсент Брајтмозер (Vincent Breitmoser)
 

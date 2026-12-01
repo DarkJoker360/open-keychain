@@ -9,6 +9,7 @@
 
 
 ## المطورون الرئيسيون
+  * Simone Esposito (Maintainer)
   * Dominik Schürmann (Maintainer)
   * Vincent Breitmoser
 

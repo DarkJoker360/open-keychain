@@ -9,6 +9,7 @@ Licens: GPLv3+
 [//]: # (OBS: Alfabetisk ordning)
 
 ## Huvudutvecklare
+  * Simone Esposito (Projektledare)
   * Dominik Schürmann (Projektledare)
   * Vincent Breitmoser
 

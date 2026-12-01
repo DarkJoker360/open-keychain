@@ -9,6 +9,7 @@ Lisans: GPLv3+
 [//]: # (NOTE: Alphabetic ordering)
 
 ## Ana Geliştiriciler
+  * Simone Esposito (Sürdürücü)
   * Dominik Schürmann (Sürdürücü)
   * Vincent Breitmoser
 

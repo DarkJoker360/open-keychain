@@ -9,6 +9,7 @@ Licenca: GPLv3+
 
 
 ## Main Developers
+  * Simone Esposito (Skrbnik)
   * Dominik Schürmann (Skrbnik)
   * Vincent Breitmoser
 

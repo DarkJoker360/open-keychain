@@ -9,6 +9,7 @@ Lisens: GPLv3+
 [//]: # (MERK: Alfabetisk rekkefølge)
 
 ## Hovedutviklere
+  * Simone Esposito (Vedlikeholder)
   * Dominik Schürmann (Vedlikeholder)
   * Vincent Breitmoser
 

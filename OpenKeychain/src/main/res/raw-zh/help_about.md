@@ -9,6 +9,7 @@
 [//]: # (备注: 字母顺序)
 
 ## 主要开发者
+  * Simone Esposito (维护者)
   * Dominik Schürmann (维护者)
   * Vincent Breitmoser
 
