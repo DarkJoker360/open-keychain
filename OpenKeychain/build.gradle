@@ -24,7 +24,7 @@ dependencies {
     implementation 'com.squareup.okhttp3:okhttp-urlconnection:5.2.1'
     implementation 'org.apache.james:apache-mime4j-core:0.8.13'
     implementation 'org.apache.james:apache-mime4j-dom:0.8.13'
-    implementation "com.squareup.sqldelight:android-driver:1.5.5"
+    implementation 'com.squareup.sqldelight:android-driver:1.5.5'
 
     // UI
     implementation 'com.github.SufficientlySecure:html-textview:v3.5'
@@ -49,13 +49,13 @@ dependencies {
 
     // libs as submodules
     implementation project(':openpgp-api-lib')
+    implementation project(':extern:bouncycastle:pg')
     implementation project(':nfcsweetspot')
     implementation project(':sshauthentication-api')
     implementation project(':extern:MaterialChipsInput')
 
     // implementation project(':openkeychain:extern:bouncycastle:core')
     implementation 'org.bouncycastle:bcprov-jdk18on:1.77'
-    implementation project(':extern:bouncycastle:pg')
     // implementation project(':openkeychain:extern:bouncycastle:prov')
 
     implementation 'androidx.work:work-runtime:2.10.5'
@@ -93,7 +93,7 @@ android {
 
     defaultConfig {
         minSdkVersion 23
-        targetSdkVersion 36
+        targetSdkVersion 37
         versionCode 60500
         versionName "6.0.5"
         applicationId "org.sufficientlysecure.keychain.yubikey"
@@ -219,6 +219,8 @@ android {
     }
 
     buildFeatures {
+        buildConfig true
+        resValues true
         dataBinding true
     }
 
