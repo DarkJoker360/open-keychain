@@ -94,8 +94,8 @@ android {
     defaultConfig {
         minSdkVersion 23
         targetSdkVersion 37
-        versionCode 60500
-        versionName "6.0.5"
+        versionCode 60600
+        versionName "6.0.6"
         applicationId "org.sufficientlysecure.keychain.yubikey"
         // the androidjunitrunner is broken regarding coverage, see here:
         // https://code.google.com/p/android/issues/detail?id=170607

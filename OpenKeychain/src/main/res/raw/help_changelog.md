@@ -1,5 +1,8 @@
 [//]: # (NOTE: Please put every sentence in its own line, Transifex puts every line in its own translation field!)
 
+## 6.0.6
+* Updates for Android 17
+
 ## 6.0.5
   * Add monochrome icon
   * Add security token authentication feature
