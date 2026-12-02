@@ -20,6 +20,7 @@ package org.sufficientlysecure.keychain.provider;
 
 import java.io.ByteArrayOutputStream;
 import java.io.InputStream;
+import java.util.Objects;
 
 import android.app.Application;
 import androidx.annotation.NonNull;
@@ -31,7 +32,6 @@ import org.junit.runner.RunWith;
 import org.openintents.openpgp.OpenPgpSignatureResult;
 import org.robolectric.RuntimeEnvironment;
 import org.robolectric.shadows.ShadowLog;
-import org.robolectric.util.Util;
 import org.sufficientlysecure.keychain.KeychainTestRunner;
 import org.sufficientlysecure.keychain.daos.KeyWritableRepository;
 import org.sufficientlysecure.keychain.operations.results.DecryptVerifyResult;
@@ -125,9 +125,10 @@ public class Cv25519Test {
 
     private byte[] readBytesFromResource(String name) throws Exception {
         ByteArrayOutputStream baos = new ByteArrayOutputStream();
-        InputStream input = Cv25519Test.class.getResourceAsStream(name);
-
-        Util.copy(input, baos);
+        try (InputStream input = Objects.requireNonNull(
+                Cv25519Test.class.getResourceAsStream(name), name)) {
+            input.transferTo(baos);
+        }
 
         return baos.toByteArray();
     }
